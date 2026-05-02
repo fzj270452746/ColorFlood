@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "imgi_10_web-abstract-business-elements-with-colorful-round-buttons-square-frames-icons-isolated_1284-45021.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
